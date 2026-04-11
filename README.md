@@ -1,4 +1,4 @@
-### **README: LERP Interactive Demo**
+**LERP Interactive Demo**
 
 #### **Project Overview**
 This project demonstrates the application of **Linear Interpolation (LERP)** to create smooth, responsive user interactions. It maps real-time mouse coordinates to dynamic visual styles (color and movement) to illustrate foundational **HCI (Human-Computer Interaction)** principles.
